@@ -1,0 +1,13 @@
+2026-05-27T22:07:20.293+07:00  INFO 34368 --- [Ss12ex1] [restartedMain] springboot.ss12ex1.Ss12ex1Application    : Starting Ss12ex1Application using Java 21.0.7 with PID 34368 (D:\JavaWebService\bt\Ss12ex1\build\classes\java\main started by admin in D:\JavaWebService\bt\Ss12ex1)
+2026-05-27T22:07:20.295+07:00  INFO 34368 --- [Ss12ex1] [restartedMain] springboot.ss12ex1.Ss12ex1Application    : No active profile set, falling back to 1 default profile: "default"
+2026-05-27T22:07:21.372+07:00  INFO 34368 --- [Ss12ex1] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-27T22:07:21.373+07:00  INFO 34368 --- [Ss12ex1] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-05-27T22:07:22.031+07:00  INFO 34368 --- [Ss12ex1] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-27T22:07:22.284+07:00  INFO 34368 --- [Ss12ex1] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@4ee7cea
+2026-05-27T22:07:22.285+07:00  INFO 34368 --- [Ss12ex1] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-27T22:07:22.333+07:00  WARN 34368 --- [Ss12ex1] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-27T22:07:22.812+07:00  WARN 34368 --- [Ss12ex1] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-27T22:07:23.368+07:00  INFO 34368 --- [Ss12ex1] [restartedMain] springboot.ss12ex1.Ss12ex1Application    : Started Ss12ex1Application in 3.595 seconds (process running for 4.926)
+2026-05-27T22:07:36.774+07:00  INFO 34368 --- [Ss12ex1] [http-nio-8080-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-27T22:08:13.031+07:00  INFO 34368 --- [Ss12ex1] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-05-27T22:08:13.036+07:00  INFO 34368 --- [Ss12ex1] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
